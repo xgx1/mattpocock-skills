@@ -1,6 +1,6 @@
 ---
 name: tdd
-description: Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests.
+description: Test-driven development（TDD 单入口）：红-绿-重构循环、测试写在哪、反模式；也含本机双模式（TDD 编写 / 跑全部测试并清理过时用例）。Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", 写测试/跑测试/TDD/验证测试, or wants integration tests.
 ---
 
 # Test-Driven Development
@@ -36,3 +36,15 @@ When the shape of that interface is itself in question (how deep the module is, 
 - **Red before green.** Write the failing test first, then only enough code to pass it. Don't anticipate future tests or add speculative features.
 - **One slice at a time.** One seam, one test, one minimal implementation per cycle.
 - **Refactoring is not part of the loop.** It belongs to the review stage (see the `code-review` skill), not the red → green implementation cycle.
+
+## Modes
+
+One entry for all TDD work. Default = the red → green loop above. Load only the reference you need:
+
+| Task | Reference |
+|---|---|
+| Write a feature test-first, or verify (run the whole suite, prune stale tests) | [references/write-feature.md](references/write-feature.md) |
+| Test examples | [tests.md](tests.md) |
+| Mocking guidance | [mocking.md](mocking.md) |
+
+The old separate entry `tdd-write-feature` is merged here: if it is requested by name, use this skill and read `references/write-feature.md`. The verification mode still ends by running the full suite green.

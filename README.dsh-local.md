@@ -45,3 +45,10 @@ DSH 技能分组仓：**mattpocock-skills**
 - `writing-shape`
 
 由 `dsh-extensions/install-skill.sh` 软链进 `~/.dsh/skills/`。
+## 2026-12-16 本地合并（TDD 单入口）
+
+- `skills/engineering/tdd` 成为 TDD 单入口：frontmatter description 增加中文触发词与「本机双模式」说明，
+  正文末尾新增「Modes」表。
+- 新增 `skills/engineering/tdd/references/write-feature.md`（合并自 `self-dsh/tdd-write-feature`）。
+- `self-dsh/tdd-write-feature` 不再单独安装（`skills.disabled` 有 `skill:tdd-write-feature`），
+  `tdd-fanout` 与 `add-software-feature` 的引用已改指 `tdd`。
